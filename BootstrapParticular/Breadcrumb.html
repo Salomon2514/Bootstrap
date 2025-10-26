@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+    &ensp;&ensp;<nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+     &ensp;&ensp;<li class="breadcrumb-item"><a href="#">Home</a></li>
+    &ensp;&ensp; <li class="breadcrumb-item active" aria-current="page">Library</li>
+  </ol>
+</nav>
+
+<form>
+    <div style="margin:1em">
+        <label for="week1">Enter week1</label><br />
+        <input type="week" id="week1" name="week1" value="2024-W25" placeholder="Choose week"/>
+    </div>
+</form>
+
+<br><br>
+<form>
+    <div style="margin:1em">
+        <label for="week1">Enter date</label><br />
+        <input type="date" id="date1" name="date1" value="2024-W25" placeholder="Enter date"/>
+    </div>
+</form>
+
+<br>
+<div style="margin:1em">
+<form name="sampleform" id="form-1" action = "form.php" method="post">
+<fieldset>
+<legend>this is a form</legend>
+<input type="text" name="username" value="">
+<input type="submit" name = "submit" value ="Send">
+</fieldset></form></div>
+
+<br>
+
+<div style="margin:1em">
+<label id ="labelUsername" for = "username"> Username </label>
+<input type="text" name ="username" id= "username" value = "">
+<div>
+<label id = "labelRemenber" for ="remember">Remember me </label>
+<input type = "checkbox" name ="remember" id= “remember” value =""></div>
+
+
+<br>
+<div style="margin:1em">
+
+<input list="languageList" id="languages" />
+<datalist id = "languageList">
+<option value = "1">Javascript </option>
+<option value = "2">TypeScript </option>
+<option value = "3">CoffeeScript </option>
+</datalist></div>
+
+
+<br/>
+<div style="margin:1em">
+    <input Type= "button" value="Normal button" autofocus="autofocus" id = "btn" />
+    <input type = "reset" value = "Reset All" disabled= "disabled" id ="rst" />
+    <input type = "submit" value = "Send form" autofocus="autofocus" id = "sbmt" />
+
+</div>
+
+
+
+<br/><div style="margin:1em">
+<meter value = "5" min = "0" low = "1" high = "9" optimun= "5" id = "myMeter">theis is a meter form 0 to 10
+</meter>
+
+<br>
+<video id = "myVideo" width = "320" height = "240" controls autoplay="autoplay" loop>
+    <source src = "Proporcion.mp4" type = "video/mp4"></video>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
